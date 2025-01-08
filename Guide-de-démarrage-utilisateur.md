@@ -17,6 +17,18 @@ Ce document est un guide de démarrage utilisateur, il vous aidera à comprendre
 
 Node.js doit être installé sur votre machine.
 
+De plus, il faut se placer dans le répertoire du projet avec la commande :
+
+```bash
+cd
+```
+
+Installez les modules requis avec la commande :
+
+```bash
+npm install
+```
+
 ## Fonctionnement et Utilisation
 
 L'exécution de l'application se fait à partir de Cli.js comme mentionné précédemment.
